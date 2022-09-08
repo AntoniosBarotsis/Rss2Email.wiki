@@ -17,4 +17,4 @@ An alternative is doing *exactly that* but with the extra overhead of building a
 
 And lastly, I have created a [separate branch](https://github.com/AntoniosBarotsis/Rss2Email/tree/aws-lambda) (which I will keep updated with the master branch) that adds the necessary boilerplate to run this as an AWS Lambda Function. This is what I am currently using myself. I split this into a separate branch because I did not want the boilerplate to prevent anyone from just cloning and running the repository as it is something I myself find annoying.
 
-I used the [lambda_runtime](https://docs.rs/lambda_runtime/latest/lambda_runtime/index.html) crate but I ended up making use of the Dockerfile present in the repo instead of using their way of packaging the app. 
+I used the [lambda_runtime](https://docs.rs/lambda_runtime/latest/lambda_runtime/index.html) crate but I personally ended up making use of the Dockerfile present in the repo instead of using their way of packaging the app. 
