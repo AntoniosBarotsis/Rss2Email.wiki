@@ -15,19 +15,13 @@ An alternative is doing *exactly that* but with the extra overhead of building a
 
 #### ⚠ IMPORTANT ⚠
 
-If you are planning on building the docker image for use outside of [AWS Lambda](https://aws.amazon.com/lambda/) then open the Dockerfile and change these lines
+If you are planning on building the docker image for use on [AWS Lambda](https://aws.amazon.com/lambda/) then use `--build-arg compile_flag="--features aws-lambda"` in your Docker build command.
 
-```Dockerfile
-# FROM
-ARG compile_flag="--features aws-lambda"
-# ARG compile_flag=""
-
-# TO
-# ARG compile_flag="--features aws-lambda"
-ARG compile_flag=""
+```sh
+docker build -t rss2email --build-arg compile_flag="--features aws-lambda" .
 ```
 
-This will make sure to compile the project without all the stuff needed to run on AWS Lambda. The reason why this is the default is simply that I am hosting it on Lambda myself so it is convenient.
+This will make sure to compile the project **with** all the stuff needed to run on AWS Lambda which by default is disabled for ease of running the code locally.
 
 ### AWS
 
