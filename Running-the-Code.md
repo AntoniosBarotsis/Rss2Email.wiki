@@ -8,6 +8,8 @@ Copy the contents of [`.env.example`](https://github.com/AntoniosBarotsis/Rss2Em
 - `EMAIL_ADDRESS` is for your sender and receiver email address specified in your SendGrid account
 - `DAYS` is an optional parameter (defaults to `7`) that tells the code how many days before the time of execution it should look for blog posts.
 
+Right now, emails are sent to and from the same account as that works fine for me, if you have a separate email that you want to use then let me know by creating an [issue](https://github.com/AntoniosBarotsis/Rss2Email/issues/new/choose) and I'll implement that!
+
 ## Adding RSS Feeds
 
 Create a file `feeds.txt` and place some links inside of it like so:
