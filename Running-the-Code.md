@@ -1,5 +1,3 @@
-# Running the Code
-
 After having gained your Sendgrid API key, you are now ready to run the code.
 
 ## Creating the `.env` File
